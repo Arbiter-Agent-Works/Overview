@@ -26,4 +26,4 @@ We are building an open-source observability and evaluation infrastructure for e
 Scan the QR code on WeChat to follow our official account, **AI智能体治理工坊**, for the latest global AI governance insights.
 
 微信搜索并关注公众号：**AI智能体治理工坊**，获取全球 AI 治理前沿洞察与硬核评测方法论。
-![AI智能体治理工坊公众号二维码](images/arbiter-qr.jpg)
+![AI智能体治理工坊公众号二维码](arbiter-qr/arbiter-qr.jpg)
